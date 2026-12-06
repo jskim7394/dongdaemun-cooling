@@ -7,18 +7,18 @@ window.CoolModel = (() => {
   const CFG = { effScale: 1, onMin: 10, windScale: 1, paveReflect: true };
   const duty = () => CFG.onMin / 15;          // 15분 주기 중 가동 분
   const MODE = {
-    mist:    { label: "미스트 + 하부 살수", color: "#0E7C86" },
-    flush:   { label: "하부 살수만 (고습)", color: "#3B6FB6" },
-    night:   { label: "야간 방열 살수",     color: "#6B5CA5" },
+    mist:    { label: "미스트 + 바닥 살수", color: "#0E7C86" },
+    flush:   { label: "바닥 살수만 (습도 높음)", color: "#3B6FB6" },
+    night:   { label: "저녁 살수",           color: "#6B5CA5" },
     off:     { label: "정지",               color: "#A3AAB6" },
     passive: { label: "쿨페이브먼트만 (소화전 없음)", color: "#B7832F" },
-    rain:    { label: "강우 정지",           color: "#2B3A55" },
-    fire:    { label: "119 출동 · 급수 차단", color: "#C0392B" },
+    rain:    { label: "강우 시 정지",        color: "#2B3A55" },
+    fire:    { label: "119 출동으로 급수 차단", color: "#C0392B" },
   };
   const TYPE_LABEL = {
-    A: "유형 A · 기존 그늘막 + 지상식 소화전",
-    BC: "유형 B/C 미확정 · 그늘막 없음 + 지상식 소화전",
-    D: "유형 D · 35m 내 지상식 소화전 없음",
+    A: "유형 A · 기존 그늘막 + 지상 소화전",
+    BC: "유형 B/C (미확정) · 그늘막 없음 + 지상 소화전",
+    D: "유형 D · 35m 안 지상 소화전 없음",
   };
   // 물 사용량 가정값 (화면에서 조정 가능)
   const WATER = { nozzlesPerPole: 10, lpmPerNozzle: 0.05, flushMm: 1.0, sidewalkM: 3 };

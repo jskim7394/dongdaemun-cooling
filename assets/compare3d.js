@@ -464,15 +464,15 @@
       <div>지면온도 <b>${R.tg != null ? fmt(R.tg, 1, "℃") : "자료 없음"}</b> <span style="color:#7A8292">(ASOS)</span></div>
       <div>미스트 가동 <b>${mist.length}</b> / ${C.res.filter((r) => r.seg.seg_type !== "D").length} 구간</div>
       <div>구간 평균 기온 저감 <b>${dTa != null ? fmt(dTa, 1, "℃") : "–"}</b></div>
-      <div>노즐 주변 최대 저감 <b>${C.minD < -0.05 ? fmt(C.minD, 1, "℃") : "–"}</b> <span style="color:#7A8292">(1.5m)</span></div>
+      <div>폴대 주변 최대 저감 <b>${C.minD < -0.05 ? fmt(C.minD, 1, "℃") : "–"}</b> <span style="color:#7A8292">(1.5m)</span></div>
       <div>쿨페이브먼트 <b>${C.res.filter((r) => r.seg.prescription.includes("쿨페이브먼트")).length}개 구간</b> · 기온 ${R.hour >= 10 && R.hour < 18 ? "−0.5" : "−0.1"}℃, 노면 −6℃</div>`;
     $("lbl-l").textContent = R.label;
-    $("lbl-r").textContent = mist.length ? `미스트 ${mist.length}개 구간 가동` : (counts.flush ? "고습으로 하부 살수만" : counts.night ? "야간 방열 살수 (공기 냉각 없음)" : "가동 조건 아님");
+    $("lbl-r").textContent = mist.length ? `미스트 ${mist.length}개 구간 가동` : (counts.flush ? "습도가 높아 바닥 살수만" : counts.night ? "저녁 살수 (공기 냉각 없음)" : "가동 조건 미충족");
     const [lo, hi] = G.range;
     $("lg-bar").style.background = `linear-gradient(90deg, ${STOPS.map((c) => `rgb(${c.join(",")})`).join(",")})`;
     $("lg-diff").hidden = !S.diff;
     $("lg-dbar").style.background = `linear-gradient(90deg, ${DSTOPS.slice().reverse().map((c) => `rgb(${c.join(",")})`).join(",")})`;
-    $("lbl-r-title").textContent = S.diff ? "가동 − 현재 차이" : "열저감 시스템 가동";
+    $("lbl-r-title").textContent = S.diff ? "가동 − 현재 차이" : "시스템 가동";
     $("lg-ticks").innerHTML = Array.from({ length: hi - lo + 1 }, (_, i) => `<span>${lo + i}</span>`).filter((_, i, a) => a.length < 9 || i % 2 === 0).join("");
     $("lg-modes").innerHTML = ["mist", "flush", "night", "off", "passive"].map((m) => `<span><i style="background:${M.MODE[m].color}"></i>${M.MODE[m].label}</span>`).join("")
       + `<span><i style="background:#fff;border:1px solid #999;height:2px"></i>바람 입자</span>`;
@@ -579,5 +579,5 @@
     $("play").textContent = "재생"; $("play").classList.remove("on");
   }
 
-  init().catch((e) => { $("loading").textContent = "3D 화면을 불러오지 못했습니다: " + e.message; console.error(e); });
+  init().catch((e) => { $("loading").textContent = "3D 화면을 불러오지 못했습니다. " + e.message; console.error(e); });
 })();
