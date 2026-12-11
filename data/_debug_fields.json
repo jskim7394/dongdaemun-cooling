@@ -1,6 +1,6 @@
 {
  "service": "IotVdata017",
- "total": 839613,
+ "total": 866292,
  "keys": [
   "MDL_NO",
   "SN",
@@ -71,17 +71,17 @@
  },
  "sample": {
   "MDL_NO": "SDOT001",
-  "SN": "V02Q1941015",
-  "MSRMT_HR": "2026-12-09_23:07:00",
+  "SN": "V02Q1941006",
+  "MSRMT_HR": "2026-12-10_23:07:00",
   "RGN": "residential_area",
-  "CGG": "Seongdong-gu",
-  "DONG": "Seongsu1ga1(il)-dong",
-  "MAX_TP": "7.1",
-  "AVG_TP": "7.0",
-  "MIN_TP": "6.8",
-  "MAX_HUM": "70.",
-  "AVG_HUM": "68.",
-  "MIN_HUM": "67.",
+  "CGG": "Mapo-gu",
+  "DONG": "Ahyeon-dong",
+  "MAX_TP": "6.8",
+  "AVG_TP": "6.2",
+  "MIN_TP": "5.7",
+  "MAX_HUM": "89.",
+  "AVG_HUM": "87.",
+  "MIN_HUM": "83.",
   "MAX_WSPD": "",
   "AVG_WSPD": "",
   "MIN_WSPD": "",
@@ -127,6 +127,6 @@
   "MAX_OZON": "",
   "AVG_OZON": "",
   "MIN_OZON": "",
-  "REG_DT": "2026-12-09 23:08:07"
+  "REG_DT": "2026-12-10 23:08:05"
  }
 }
