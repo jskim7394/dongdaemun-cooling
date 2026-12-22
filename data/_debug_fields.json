@@ -1,6 +1,6 @@
 {
  "service": "IotVdata017",
- "total": 788110,
+ "total": 802608,
  "keys": [
   "MDL_NO",
   "SN",
@@ -71,17 +71,17 @@
  },
  "sample": {
   "MDL_NO": "SDOT001",
-  "SN": "OC3CL200178",
-  "MSRMT_HR": "2026-12-19_14:07:00",
+  "SN": "V02Q2300001",
+  "MSRMT_HR": "2026-12-22_23:07:00",
   "RGN": "residential_area",
-  "CGG": "Gangseo-gu",
-  "DONG": "Banghwa1(il)-dong",
-  "MAX_TP": "-0.1",
-  "AVG_TP": "-0.4",
-  "MIN_TP": "-0.7",
-  "MAX_HUM": "38.",
-  "AVG_HUM": "37.",
-  "MIN_HUM": "36.",
+  "CGG": "Gwanak-gu",
+  "DONG": "Sinllim-dong",
+  "MAX_TP": "6.1",
+  "AVG_TP": "5.9",
+  "MIN_TP": "5.6",
+  "MAX_HUM": "100",
+  "AVG_HUM": "100",
+  "MIN_HUM": "100",
   "MAX_WSPD": "",
   "AVG_WSPD": "",
   "MIN_WSPD": "",
@@ -94,9 +94,9 @@
   "MAX_UV": "",
   "AVG_UV": "",
   "MIN_UV": "",
-  "MAX_NIS": "75",
-  "AVG_NIS": "70",
-  "MIN_NIS": "67",
+  "MAX_NIS": "35",
+  "AVG_NIS": "35",
+  "MIN_NIS": "35",
   "MAX_VIBR_XCRD": "",
   "AVG_VIBR_XCRD": "",
   "MIN_VIBR_XCRD": "",
@@ -127,6 +127,6 @@
   "MAX_OZON": "",
   "AVG_OZON": "",
   "MIN_OZON": "",
-  "REG_DT": "2026-12-19 14:08:05"
+  "REG_DT": "2026-12-22 23:08:52"
  }
 }
